@@ -10,8 +10,6 @@
 > **Candidate:** Karthik  
 > **Repository:** [https://github.com/KARTHIK122635/AI-eco](https://github.com/KARTHIK122635/AI-eco)  
 > **Live Google Sheets Dashboard:** [https://docs.google.com/spreadsheets/d/194VUo-VyuEiqSIk-4xq9z2ZA_NiD9UkiOU_nP0IzuLI](https://docs.google.com/spreadsheets/d/194VUo-VyuEiqSIk-4xq9z2ZA_NiD9UkiOU_nP0IzuLI)  
-> **Submission Form:** [https://forms.gle/3JJhukomumTFueRW7](https://forms.gle/3JJhukomumTFueRW7)
-
 ---
 
 ## 🏆 Assessment Requirements Fulfillment Matrix
