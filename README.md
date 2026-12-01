@@ -216,5 +216,4 @@ python scripts/dry_run_phase6_sheets.py
 - **Role:** AI Engineer (Demo Task)
 - **Repository:** [https://github.com/KARTHIK122635/AI-eco](https://github.com/KARTHIK122635/AI-eco)
 - **Primary Branch:** `main`
-- **Assessment Verdict:** **100% of Requirements Fulfilled**
-- **Submission Form:** [https://forms.gle/3JJhukomumTFueRW7](https://forms.gle/3JJhukomumTFueRW7)
+
